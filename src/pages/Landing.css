@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.landing-screen {
+  width: 360px;
+  height: 640px;
+  margin: 20px auto;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Steps */
+.steps {
+  position: absolute;
+  top: 60px;
+  left: 40px;
+}
+
+.step {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #f5b400;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-1 { top: 0; left: 0; }
+.step-2 { top: 40px; left: 40px; }
+.step-3 { top: 70px; left: 45px; }
+.step-4 { top: 100px; left: 70px; }
+.step-5 { top: 130px; left: 90px; }
+.step-6 { top: 160px; left: 110px; }
+
+/* Content */
+.landing-content {
+  margin-top: auto;
+}
+
+.landing-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.landing-subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 24px;
+}
+
+/* Buttons */
+.landing-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.landing-btn.primary {
+  background: #6c3cff;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.landing-btn.secondary {
+  background: #e8ddff;
+  color: #4a2cc4;
+}
